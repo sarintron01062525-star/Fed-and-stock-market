@@ -1,0 +1,26 @@
+name: daily-digest
+
+on:
+  schedule:
+    - cron: "30 0 * * 2-6"   # 07:30 เวลาไทย อังคาร-เสาร์ (สรุปเช้า)
+    - cron: "30 9 * * 1-5"   # 16:30 เวลาไทย จันทร์-ศุกร์ (สรุปบ่าย)
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python daily_digest.py
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          DISCORD_DIGEST_WEBHOOK_URL: ${{ secrets.DISCORD_DIGEST_WEBHOOK_URL }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
