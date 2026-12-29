@@ -1157,9 +1157,18 @@
       "4cf781f3f38ea25d976b6aa1d6f12c9e",
       "cbea0c5ca49602527fe0369edca0a02d",
       "7e0ad995374b30c5f73a1aeb4a04d515",
-      "bdbaa34b5b1a99e9fe2bc32a124eda82"
+      "bdbaa34b5b1a99e9fe2bc32a124eda82",
+      "87775eea4e3075fed8c508472547973c",
+      "46c5dae6f3518b345cd600006950cad1",
+      "2dd40098e323439c5c60529507a6f072",
+      "f0e6fe54164da44eed3a4f78dac3e25e",
+      "d25ee519d5ac645a5c6f3dfd45e919c1",
+      "d343e859615424dea785aee95e0b0cb4",
+      "8062de02217a49bb67f5717a486bc518"
     ],
-    "alerted": {},
+    "alerted": {
+      "^SET.BK": "2026-12-29"
+    },
     "feeds": [
       "🏛 Fed - นโยบายการเงิน",
       "🏛 Fed - ประกาศทั่วไป",
